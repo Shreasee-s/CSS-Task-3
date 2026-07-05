@@ -1,0 +1,48 @@
+body{
+    background-color: rgb(228, 85, 142);
+}
+
+.head{
+    color: darkblue;
+}
+
+#bglime{
+    background-color: lime;
+}
+
+p{
+    color: white;
+}
+
+#para{
+    color:green ;
+}
+
+#secondpara{
+    color: black;
+    font-size: larger;
+}
+
+#firstheading{
+    color: red;
+}
+
+ul{
+    color: white;
+}
+
+a[href = "https://upskillmafia.com/"]{
+    background-color: yellow;
+}
+
+a[href = "https://www.google.com/"]{
+    background-color: blue;
+}
+
+ol>li:nth-of-type(2) {
+  color: blue;
+}
+
+ol>li:nth-of-type(3) {
+  color: red;
+}
